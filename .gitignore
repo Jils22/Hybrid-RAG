@@ -1,0 +1,10 @@
+ven/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+.DS_Store
+.ipynb_checkpoints/
+Data/uploaded_files/*
+!.gitkeep
